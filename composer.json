@@ -1,0 +1,8 @@
+{
+  "name": "cold-email/system",
+  "description": "Simple cold email automation system",
+  "type": "project",
+  "require": {
+    "phpmailer/phpmailer": "^6.9"
+  }
+}
